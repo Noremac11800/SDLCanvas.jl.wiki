@@ -1,6 +1,6 @@
 # Drawing
 
-The [Draw](http://192.168.1.21:8080/cam/JLGame.jl/blob/main/src/draw.jl) module exposes a series of functions for drawing graphics primitives. The list of graphics primitives currently implemented in JLGame are as follows:
+The [Draw](https://github.com/Noremac11800/JLGame.jl/blob/main/src/draw.jl) module exposes a series of functions for drawing graphics primitives. The list of graphics primitives currently implemented in JLGame are as follows:
 - draw_pixel
 - draw_line
 - draw_arc
