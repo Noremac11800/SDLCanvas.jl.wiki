@@ -1,6 +1,6 @@
 # Drawing
 
-The [Draw](https://github.com/Noremac11800/JLGame.jl/blob/main/src/draw.jl) module exposes a series of functions for drawing graphics primitives. The list of graphics primitives currently implemented in JLGame are as follows:
+The [Draw](https://github.com/Noremac11800/SDLCanvas.jl/blob/main/src/draw.jl) module exposes a series of functions for drawing graphics primitives. The list of graphics primitives currently implemented in SDLCanvas are as follows:
 - draw_pixel
 - draw_line
 - draw_arc
@@ -10,7 +10,7 @@ The [Draw](https://github.com/Noremac11800/JLGame.jl/blob/main/src/draw.jl) modu
 - draw_rect
 - draw_filled_rect
 
-**Note**: None of the graphics primitives implemented in JLGame have anti-aliasing capabilities. For now, this is due to a lack of bindings for the the [SDL_gfx](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/) C library for Julia. 
+**Note**: None of the graphics primitives implemented in SDLCanvas have anti-aliasing capabilities. For now, this is due to a lack of bindings for the the [SDL_gfx](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/) C library for Julia. 
 
 ---
 
